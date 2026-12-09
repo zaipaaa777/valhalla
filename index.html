@@ -40,7 +40,7 @@
     <header class="max-w-6xl mx-auto px-6 py-6">
         <nav class="flex items-center justify-between">
 
-            <a href="#" class="text-2xl font-bold">Software</a>
+            <a href="#" class="text-2xl font-bold">Valhalla</a>
 
             <!--menu-->
 
@@ -48,6 +48,7 @@
                 <li><a href="#inicio" class="hover:text-accent">Inicio</a></li>
                 <li><a href="#nosotros" class="hover:text-accent">Nosotros</a></li>
                 <li><a href="#servicios" class="hover:text-accent">Servicios</a></li>
+                <li><a href="#preguntas" class="hover:text-accent">Preguntas</a></li>
                 <li><a href="#testimonios" class="hover:text-accent">Testimonios</a></li>
                 <li><a href="#precios" class="hover:text-accent">Precios</a></li>
             </ul>
@@ -154,7 +155,159 @@
                 </div>
             </div>
         </section>
+
+        <!--preguntas + faq-->
+
+        <section id="preguntas" class="w-full px-6 md:px-12 py-20">
+            <div class="w-full flex flex-col md:flex-row justify-between items-start gap-12">
+
+                <div class="w-full md:w-3/5 divide-y divide-white/10 border-b border-white/10">
+
+                    <details class="py-5">
+                        <summary class="flex items-center justify-between gap-4 cursor-pointer font-medium list-none">
+                            <span>¿Cómo me registro en el servicio?</span>
+                            <span class="w-6 h-6 shrink-0 rounded-full bg-accent text-bg flex items-center justify-center text-sm font-bold">+</span>
+                        </summary>
+
+                        <p class="text-sm text-muted mt-3 leading-relaxed">"Déjanos tu correo y un asesor te contactará en menos de 24 horas."</p>
+                    </details>
+
+                    <details class="py-5">
+                        <summary class="flex items-center justify-between gap-4 cursor-pointer font-medium list-none">
+                            <span>¿Qué debo preparar antes de empezar? </span>
+                            <span class="w-6 h-6 shrink-0 rounded-full bg-accent text-bg flex items-center justify-center text-sm font-bold">+</span>
+                        </summary>
+
+                        <p class="text-sm text-muted mt-3 leading-relaxed">"Acceso de lectura a tu repositorio y una breve descripción de tu producto."</p>
+                    </details>
+
+                    <details class="py-5">
+                        <summary class="flex items-center justify-between gap-4 cursor-pointer font-medium list-none">
+                            <span>¿Mi empresa necesita un equipo técnico propio? </span>
+                            <span class="w-6 h-6 shrink-0 rounded-full bg-accent text-bg flex items-center justify-center text-sm font-bold">+</span>
+                        </summary>
+
+                        <p class="text-sm text-muted mt-3 leading-relaxed">"No. Nuestro reporte está pensado para que cualquier persona del negocio entienda las prioridades."</p>
+                    </details>
+                </div>
+
+                <!--boletin y formulario-->
+
+                <div class="w-full md:w-96">
+                    <h2 class="text-3xl font-bold leading-tight">¿Cómo podemos ayudarte?</h2>
+
+                    <p class="text-sm text-muted mt-3 leading-relaxed">Suscríbete a nuestro boletín y recibe novedades sobre seguridad y buenas prácticas.</p>
+
+                    <form class="mt-6 flex items-center bg-surface rounded-full p-1">
+                        <input type="email" placeholder="example@gmail.com" required class="bg-transparent text-white placeholder-muted px-5 py-3 flex-1 min-w-0 outline-none text-sm invalid:text-error">
+
+                        <button type="submit" class="bg-accent text-bg font-semibold rounded-full px-6 py-3 text-sm cursor-pointer">
+                            Suscribirme
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+
+        <!--testimonios-->
+
+        <section id="testimonios" class="max-w-6xl mx-auto px-6 pb-24">
+
+            <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
+                <div>
+                    <span class="text-accent text-sm font-semibold">Testimonios</span>
+                    <h2 class="text-3xl md:text-4xl font-bold mt-2">Lo que dicen nuestros clientes</h2>
+                </div>
+                
+            </div>
+
+            
+            <div class="flex gap-6 overflow-x-auto scroll-smooth snap-x snap-mandatory pb-4">
+
+               
+                <article id="testimonio-1" class="snap-start shrink-0 w-full sm:w-[400px] bg-accent text-bg rounded-3xl p-6">
+                    <div class="flex items-center gap-3 mb-4">
+                        <img
+                            src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=120"
+                            alt="Amelia Ortiz"
+                            class="w-12 h-12 rounded-full object-cover"
+                        >
+                        <div>
+                            <h3 class="font-bold">Amelia Ortiz</h3>
+                            <p class="text-xs opacity-80">Gerente general</p>
+                        </div>
+                    </div>
+                    <p class="text-sm leading-relaxed">
+                        "Encontraron en una semana problemas que llevábamos meses sin ver. El reporte fue clarísimo.""
+                    </p>
+                </article>
+
+                
+                <article id="testimonio-2" class="snap-start shrink-0 w-full sm:w-[400px] bg-surface text-white rounded-3xl p-6">
+                    <div class="flex items-center gap-3 mb-4">
+                        <img
+                            src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=120"
+                            alt="Jacobo Restrepo"
+                            class="w-12 h-12 rounded-full object-cover"
+                        >
+                        <div>
+                            <h3 class="font-bold">Jacobo Restrepo</h3>
+                            <p class="text-xs text-muted">CTO</p>
+                        </div>
+                    </div>
+                    <p class="text-sm text-muted leading-relaxed">
+                        "Su revisión nos ayudó a lanzar la nueva versión sin incidentes.Ahora auditamos cada trimestre."
+                    </p>
+                </article>
+               
+               
+                <article id="testimonio-4" class="snap-start shrink-0 w-full sm:w-[400px] bg-surface text-white rounded-3xl p-6">
+                    <div class="flex items-center gap-3 mb-4">
+                        <img
+                            src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=120"
+                            alt="Laura Gómez"
+                            class="w-12 h-12 rounded-full object-cover"
+                        >
+                        <div>
+                            <h3 class="font-bold">Mariana Quintero</h3>
+                            <p class="text-xs text-muted"> Líder de producto</p>
+                        </div>
+                    </div>
+                    <p class="text-sm text-muted leading-relaxed">
+                        "Por fin un reporte técnico que todo el equipo entiende. Las prioridades quedaron claras desde el día uno."
+                    </p>
+                </article>
+
+            </div>
+        </section>
+
+
+        <!--footer-->
+
+
+        <!--pie de pagina-->
+
+        <!--pie de pagina-->
+
+        <!--pie de pagina-->
+
+        <footer class="bg-footer text-muted text-xs py-6">
+            <div class="max-w-6xl mx-auto px-6 flex flex-col sm:flex-row justify-between items-center gap-4">
+                <p>© 2026 Valhalla. Todos los derechos reservados.</p>
+
+                <div class="flex flex-wrap items-center gap-6">
+                    <a href="#nosotros" class="hover:text-white">Nosotros</a>
+                    <a href="#servicios" class="hover:text-white">Servicios</a>
+                    <a href="#testimonios" class="hover:text-white">Testimonios</a>
+                    <a href="#inicio" class="bg-accent text-bg font-semibold rounded-full px-4 py-1.5 hover:opacity-90">
+                        Volver arriba ↑
+                    </a>
+                </div>
+            </div>
+        </footer>
+
     </main>
-    
+
 </body>
 </html>
