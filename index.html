@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Valhalla</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        inter: ['Inter','sans-serif']
+                    },
+                    colors: {
+                        bg: '#0D121C',
+                        surface: '#1C2333',
+                        footer: '#1E293B',
+                        accent: '#D6F98A',
+                        muted: '#8A93A6',
+                        error: '#FF6B6B'
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-bg text-white font-inter">
+
+    <!--portada-->
+
+    <header class="max-w-6xl mx-auto px-6 py-6">
+        <nav class="flex items-center justify-between">
+
+            <a href="#" class="text-2xl font-bold">Software</a>
+
+            <!--menu-->
+
+            <ul class="hidden md:flex items-center gap-8 text-sm text-muted">
+                <li><a href="#inicio" class="hover:text-accent">Inicio</a></li>
+                <li><a href="#nosotros" class="hover:text-accent">Nosotros</a></li>
+                <li><a href="#servicios" class="hover:text-accent">Servicios</a></li>
+                <li><a href="#testimonios" class="hover:text-accent">Testimonios</a></li>
+                <li><a href="#precios" class="hover:text-accent">Precios</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <section id="inicio" class="max-w-5xl mx-auto px-6 pt-24 pb-36 text-center">
+
+            <h1 class="text-4xl md:text-6xl font-bold leading-tight">
+                Soluciones inteligentes para hacer crecer <span class="text-accent">tu negocio en línea</span>    
+            </h1>  
+            
+            <p class="text-muted max-w-2xl mx-auto mt-6 leading-relaxed">Auditamos tu código, detectamos riesgos antes de que lleguen a producción y te ayudamos a lanzar software confiable.</p>
+
+            <!--formulario-->
+
+            <form class="max-w-md mx-auto mt-10 flex items-center border border-muted rounded-full p-1">
+
+                <input type="email" placeholder="example@gmail.com" class="bg-transparent text-white placeholder-muted px-5 py-3 flex-1 min-w-0 outline-none text-sm">
+
+                <button type="submit" class="bg-accent text-bg font-semibold rounded-full px-6 py-3 text-sm">Suscribirme</button>
+            </form>
+        </section>
+
+        <!--nosotros-->
+
+        <section id="Nosotros" class="max-w-6xl mx-auto px-6 py-8">
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+
+                <div class="bg-surface rounded-3xl overflow-hidden min-h-80 md:order-2">
+                    <img src="assets/img/nosotros.png" alt="desarrollador de software" class="w-full h-full object-cover">
+
+                </div>
+
+                <div>
+                    <span class="text-accent text-sm font-semibold uppercase tracking-widest">Nosotros</span>
+
+                    <h2 class="text-3xl md:text-4xl font-bold mt-4 leading-tight">El mejor lugar para auditar tu software</h2>
+
+                    <p class="text-muted mt-6 leading-relaxed">ombinamos revisiones humanas y herramientas automáticas para encontrar errores,
+                    vulnerabilidades y deuda técnica. Te entregamos un reporte claro, con prioridades y pasos
+                    concretos para corregir.</p>
+
+                    <a href="#servicios" class="inline-block bg-accent text-bg font-semibold rounded-full px-7 py-3 mt-8">Conoce más →</a>
+                </div>
+            </div>
+        </section>
+    </main>
+    
+</body>
+</html>
